@@ -17,7 +17,7 @@
 # Tekoäly
 * Orange Date Mining
 
-# Degitaalinen media
+# Digitaalinen media
 * Fusion 360
 * Davinci Resolve 18
 * 7-zip
