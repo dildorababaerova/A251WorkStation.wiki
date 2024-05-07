@@ -1,7 +1,8 @@
 
 #Toimistosovellukset
 * Microsoft Office täydellisenä paikkallisena asennuksena
-* PDFgear
+* PdfGear
+* Microsoft Teams for School and Work
 
 # Tietoliikenne ja tiedonsiirto
 * PuTYY
@@ -20,6 +21,8 @@
 # Digitaalinen media
 * Fusion 360
 * Davinci Resolve 18
+* OBS Studio
+* ATEM Software Control
 
 # Apuohjelmat
 * 7-zip
@@ -27,5 +30,6 @@
 # Virtualisointityökalut
 * VMWare Workstation
 * Windows Subsystem for Linux (WSL)
+* Docker Desktop
 
 
