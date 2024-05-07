@@ -23,6 +23,7 @@
 * Davinci Resolve 18
 * OBS Studio
 * ATEM Software Control
+* Storyborder
 
 # Apuohjelmat
 * 7-zip
