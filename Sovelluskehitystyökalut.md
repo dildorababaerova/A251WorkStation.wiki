@@ -7,8 +7,11 @@
 * QT Designer
 * Bootstrap Studio
 * Node.js
+* Postman
+* Figma
 
-# TIetokantatyökalut
+
+# Tietokantatyökalut
 * PostgreSQL
 * Microsoft SQL Server
 * PGAdmin
