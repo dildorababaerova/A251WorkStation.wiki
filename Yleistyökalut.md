@@ -20,7 +20,12 @@
 # Digitaalinen media
 * Fusion 360
 * Davinci Resolve 18
-* 7-zip
+
 # Apuohjelmat
+* 7-zip
+
+# Virtualisointityökalut
+* VMWare Workstation
+* Windows Subsystem for Linux (WSL)
 
 
